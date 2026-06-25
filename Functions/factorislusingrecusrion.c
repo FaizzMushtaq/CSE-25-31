@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+long long factorial(int n) {
+   //for base case:
+    if (n <= 1) {
+        return 1;
+    }
+    // Recursive call: n! = n * (n-1)!
+    else {
+        return n * factorial(n - 1);
+    }
+}
+
+int main() {
+    int n;
+    printf("Enter a positive integer: ");
+    scanf("%d", &n);
+
+    if (n < 0) {
+        printf("Factorial is not defined for negative numbers.\n");
+    } 
+    else {
+        printf("Factorial of %d = %lld\n", n, factorial(n));
+    }
+
+    return 0;
+}
